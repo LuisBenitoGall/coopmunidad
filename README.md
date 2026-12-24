@@ -3,8 +3,8 @@
 COOPMUNIDAD
 
 ## Requisitos
-- Laravel 12 + React JS
-- PHP >= 8.2
+- Laravel 13 + React JS
+- PHP >= 8.4
 - Composer
 - MySQL
 - Node.js y npm
