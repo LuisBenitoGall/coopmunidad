@@ -57,6 +57,7 @@ use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\Admin\WorkplaceController;
 
 use Illuminate\Foundation\Application;
+use Illuminate\Foundation\Http\Middleware\PreventRequestForgery;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Response;
 use Illuminate\Support\Facades\Route;
@@ -164,7 +165,7 @@ Route::middleware(['web', 'auth'])->prefix('admin')->group(function(){
     Route::delete('/communities/{community}/logo', [CommunityController::class, 'deleteLogo'])->name('communities.logo.delete');
     Route::get('/communities/status/{id}/{status}', [CommunityController::class, 'status'])->name('communities.status');
     Route::get('/communities/{community}/select', [CommunityController::class, 'selectCompany'])->name('communities.select-get');
-    Route::post('/communities/select', [CommunityController::class, 'selectCompanyPost'])->name('communities.select')->withoutMiddleware(VerifyCsrfToken::class);
+    Route::post('/communities/select', [CommunityController::class, 'selectCompanyPost'])->name('communities.select')->withoutMiddleware(PreventRequestForgery::class);
     Route::get('/communities/refresh-session', [CommunityController::class, 'refreshSession'])->name('communities.refresh-session');
 
     //Community Accounts:
@@ -184,7 +185,7 @@ Route::middleware(['web', 'auth'])->prefix('admin')->group(function(){
     Route::delete('/companies/{company}/logo', [CompanyController::class, 'deleteLogo'])->name('companies.logo.delete');
     Route::get('/companies/status/{id}/{status}', [CompanyController::class, 'status'])->name('companies.status');
     Route::get('/companies/{company}/select', [CompanyController::class, 'selectCompany'])->name('companies.select-get');
-    Route::post('/companies/select', [CompanyController::class, 'selectCompanyPost'])->name('companies.select')->withoutMiddleware(VerifyCsrfToken::class);
+    Route::post('/companies/select', [CompanyController::class, 'selectCompanyPost'])->name('companies.select')->withoutMiddleware(PreventRequestForgery::class);
     Route::get('/companies/refresh-session', [CompanyController::class, 'refreshSession'])->name('companies.refresh-session');
 
     //Company Accounts:

@@ -13,7 +13,7 @@ globs:
 - Mantener el código coherente con las convenciones del repo.
 
 ## Stack (referencia)
-- PHP 8.2, Laravel 12, Node 22.
+- PHP 8.4, Laravel 13, Node 22.
 
 ## Fuente de verdad
 - Si hay conflicto entre conversación y artefactos: mandan los artefactos.
@@ -33,7 +33,7 @@ globs:
 ## Qué NO hacer
 - No rediseñar `spec.md` o `design.md`. Si algo no cuadra, parar y escalar.
 - No cambiar el modelo de datos “porque sí”. Solo lo que esté en tasks/design.
-- No introducir dependencias nuevas sin justificación y sin comprobar compatibilidad (PHP 8.2 / Node 22).
+- No introducir dependencias nuevas sin justificación y sin comprobar compatibilidad (PHP 8.4 / Node 22).
 
 ## Cómo manejar ambigüedades
 - Si algo es ambiguo:

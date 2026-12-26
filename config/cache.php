@@ -105,4 +105,28 @@ return [
 
     'prefix' => env('CACHE_PREFIX', Str::slug((string) env('APP_NAME', 'laravel')).'-cache-'),
 
+    /*
+    |--------------------------------------------------------------------------
+    | Serializable Classes
+    |--------------------------------------------------------------------------
+    |
+    | This value determines the classes that can be unserialized from cache
+    | storage. Laravel 13 defaults to false in new applications. This project
+    | caches Eloquent collections, so the classes below are explicitly allowed.
+    |
+    */
+
+    'serializable_classes' => [
+        Illuminate\Database\Eloquent\Collection::class,
+        Illuminate\Support\Carbon::class,
+        Carbon\Carbon::class,
+        App\Models\User::class,
+        App\Models\UserImage::class,
+        App\Models\Phone::class,
+        App\Models\Module::class,
+        App\Models\Account::class,
+        App\Models\Bank::class,
+        Spatie\Permission\Models\Role::class,
+    ],
+
 ];

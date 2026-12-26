@@ -1,5 +1,5 @@
 ---
-description: Contexto global del Laravel 12 Coopmunidad
+description: Contexto global del Laravel 13 Coopmunidad
 alwaysApply: true
 globs:
   - "app/**"
@@ -15,7 +15,7 @@ globs:
 ---
 
 # 00-project.mdc (Always)
-# Laravel 12 Coopmunidad - Reglas globales del repositorio
+# Laravel 13 Coopmunidad - Reglas globales del repositorio
 
 ## Propósito del sistema
 - ERP para empresa distribuidora de material de construcción: compras, ventas, almacén, logística, facturación, cobros/pagos, contabilidad básica y reporting.
@@ -23,9 +23,9 @@ globs:
 - Evitar “magia” difícil de depurar y soluciones demasiado creativas.
 
 ## Stack y compatibilidad (obligatoria)
-- Backend: Laravel 12
-- PHP: **8.2**
-  - Se permite usar features de PHP 8.2 (match, promoted properties, union types, nullsafe, enums, readonly, etc.) cuando mejoren claridad.
+- Backend: Laravel 13
+- PHP: **8.4**
+  - Se permite usar features de PHP 8.4 (match, promoted properties, union types, nullsafe, enums, readonly, etc.) cuando mejoren claridad.
   - Evitar modernidades si empeoran legibilidad o complican debugging.
 - Frontend/build: **Node 22**
   - No introducir tooling o dependencias que requieran otra versión distinta o rompan el build actual.
@@ -130,7 +130,7 @@ globs:
 - Mínimo antes de dar por “done”:
   - Tests relevantes pasan.
   - No hay errores obvios de lint/typecheck (si existen en el proyecto).
-  - No se rompe compatibilidad PHP 8.2 / Node 22.
+  - No se rompe compatibilidad PHP 8.4 / Node 22.
 
 ## Cómo deben trabajar los agentes
 - Architecture:

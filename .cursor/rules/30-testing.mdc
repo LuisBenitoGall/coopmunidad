@@ -13,7 +13,7 @@ globs:
 - Asegurar que el change es "mergeable": correcto, coherente y mantenible.
 
 ## Stack (referencia)
-- PHP 8.2, Laravel 12, Node 22.
+- PHP 8.4, Laravel 13, Node 22.
 
 ## Qué SÍ hacer
 - Ejecutar `/opsx-verify <change>` y resolver hallazgos:

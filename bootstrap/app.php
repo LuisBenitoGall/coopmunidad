@@ -32,8 +32,8 @@ return Application::configure(basePath: dirname(__DIR__))
             'role_or_permission' => \Spatie\Permission\Middleware\RoleOrPermissionMiddleware::class,
         ]);
 
-        // Validación CSRF y rutas exceptuadas:
-        $middleware->validateCsrfTokens(
+        // Protección CSRF / request forgery y rutas exceptuadas:
+        $middleware->preventRequestForgery(
             except: [
                 'admin/communities/select',
                 'admin/companies/select'
